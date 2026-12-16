@@ -88,15 +88,19 @@
 
         .info {
             list-style: none;
-            margin-top: 30px;
+            margin: 30px auto 0;
+            width: fit-content;
+            max-width: 100%;
         }
 
         .info li {
             display: flex;
             align-items: center;
-            justify-content: center;
+            justify-content: flex-start;
             gap: 15px;
-            padding: 15px;
+            padding: 15px 20px;
+            text-align: left;
+            color: #e0e0e0;
             background: rgba(80, 80, 80, 0.3);
             border-radius: 12px;
             transition: all 0.3s ease;
@@ -112,12 +116,11 @@
             transform: translateY(-2px);
         }
 
-        .info .email-icon,
-        .info .phone-icon {
+        .info svg {
             width: 24px;
             height: 24px;
+            flex-shrink: 0;
             color: #ffffff;
-            min-width: 30px;
         }
 
         .info p {
@@ -160,23 +163,8 @@
             }
 
             .info li {
-                flex-direction: column;
-                gap: 8px;
-                padding: 20px 15px;
-                text-align: center;
-                margin-bottom: 15px;
-            }
-
-            .info li:last-child {
-                margin-bottom: 0;
-            }
-
-            .info .email-icon,
-            .info .phone-icon,
-            .ingo .link-icon {
-                width: 28px;
-                height: 28px;
-                min-width: auto;
+                gap: 12px;
+                padding: 15px;
             }
         }
 
@@ -199,20 +187,15 @@
             }
 
             .info li {
-                padding: 18px 12px;
+                padding: 14px 12px;
             }
         }
 
         /* Touch-friendly improvements */
         @media (hover: none) and (pointer: coarse) {
             .info a {
-                padding: 8px;
-                border-radius: 6px;
                 display: inline-block;
-                min-height: 44px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
+                padding: 6px 0;
             }
         }
 
@@ -233,7 +216,7 @@
             <h2>Cloud apps, servers, and the tools that keep them running.</h2>
             <ul class="info">
                 <li>
-                  <svg class="link-icon" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg class="link-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                     <polyline points="15 3 21 3 21 9" />
                     <line x1="10" y1="14" x2="21" y2="3" />
